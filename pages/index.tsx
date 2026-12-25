@@ -12,7 +12,7 @@ const Home: NextPage = () => {
       {/* page */}
       <div className="mx-auto flex w-full max-w-screen-sm flex-col space-y-4 py-12 px-4 text-primary dark:text-secondary-focus-dark">
         <h1 className="pb-3 text-4xl font-semibold text-primary dark:text-primary-dark">What is this?</h1>
-        <p>Udon Code Studios (UCS) is a fake software company.</p>
+        <p>Udon Code Studios (UCS) is a software company.</p>
         {/* <p>
           Our core philosophy is to produce software of the highest quality. That means that even the parts you
           don&apos;t see need to be perfect.
